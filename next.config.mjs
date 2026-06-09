@@ -13,10 +13,11 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  basePath: '/Website-Building-Application-main',
   // Use this repo as Turbopack root (avoids picking C:\Users\admin when multiple lockfiles exist).
   turbopack: {
     root: projectRoot,
   },
 };
 
-export default nextConfig;
+module.exports = nextConfig;
